@@ -43,7 +43,29 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 };
 
 const uint16_t PROGMEM combo_F1[] = {KC_ESC, OSL(SYM), COMBO_END};
+const uint16_t PROGMEM combo_F2[] = {LT(NUM, KC_Q), WIN_T(KC_A), COMBO_END};
+const uint16_t PROGMEM combo_F3[] = {LT(NUM, KC_W), ALT_T(KC_R), COMBO_END};
+const uint16_t PROGMEM combo_F4[] = {LT(NUM, KC_F), CTL_T(KC_S), COMBO_END};
+const uint16_t PROGMEM combo_F5[] = {LT(NUM, KC_P), SFT_T(KC_T), COMBO_END};
+const uint16_t PROGMEM combo_F6[] = {LT(NUM, KC_B), MEH_T(KC_G), COMBO_END};
+const uint16_t PROGMEM combo_F7[] = {KC_J, MEH_T(KC_M), COMBO_END};
+const uint16_t PROGMEM combo_F8[] = {KC_L, SFT_T(KC_N), COMBO_END};
+const uint16_t PROGMEM combo_F9[] = {KC_U, CTL_T(KC_E), COMBO_END};
+const uint16_t PROGMEM combo_F10[] = {KC_Y, ALT_T(KC_I), COMBO_END};
+const uint16_t PROGMEM combo_F11[] = {KC_MINS, WIN_T(KC_O), COMBO_END};
+const uint16_t PROGMEM combo_F12[] = {KC_DEL, OSL(SYM), COMBO_END};
 
 combo_t key_combos[] = {
     COMBO(combo_F1, KC_F1),
+    COMBO(combo_F2, KC_F2),
+    COMBO(combo_F3, KC_F3),
+    COMBO(combo_F4, KC_F4),
+    COMBO(combo_F5, KC_F5),
+    COMBO(combo_F6, KC_F6),
+    COMBO(combo_F7, KC_F7),
+    COMBO(combo_F8, KC_F8),
+    COMBO(combo_F9, KC_F9),
+    COMBO(combo_F10, KC_F10),
+    COMBO(combo_F11, KC_F11),
+    COMBO(combo_F12, KC_F12),
 };
