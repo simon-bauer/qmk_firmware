@@ -69,3 +69,46 @@ combo_t key_combos[] = {
     COMBO(combo_F11, KC_F11),
     COMBO(combo_F12, KC_F12),
 };
+
+
+bool process_record_user(uint16_t keycode, keyrecord_t *record) {
+  switch (keycode) {
+      
+    // Decoroate hold for LT to NUM or NAV
+    case LT(NUM, KC_Q):
+    case LT(NAV, KC_Z):
+      if (record->tap.count == 0 && record->event.pressed) {
+        register_mods(MOD_MASK_GUI);
+      } else if (record->tap.count == 0 && !record->event.pressed){
+        unregister_mods(MOD_MASK_GUI);
+      }
+      return true;
+    case LT(NUM, KC_W):
+    case LT(NAV, KC_X):
+      if (record->tap.count == 0 && record->event.pressed) {
+        register_mods(MOD_MASK_ALT);
+      } else if (record->tap.count == 0 && !record->event.pressed){
+        unregister_mods(MOD_MASK_ALT);
+      }
+      return true;
+    case LT(NUM, KC_F):
+    case LT(NAV, KC_C):
+      if (record->tap.count == 0 && record->event.pressed) {
+        register_mods(MOD_MASK_CTRL);
+      } else if (record->tap.count == 0 && !record->event.pressed){
+        unregister_mods(MOD_MASK_CTRL);
+      }
+      return true;
+    case LT(NUM, KC_P):
+    case LT(NAV, KC_D):
+      if (record->tap.count == 0 && record->event.pressed) {
+        register_mods(MOD_MASK_SHIFT);
+      } else if (record->tap.count == 0 && !record->event.pressed){
+        unregister_mods(MOD_MASK_SHIFT);
+      }
+      return true;
+
+    default:
+      return true; // Process all other keycodes normally
+  }
+}
