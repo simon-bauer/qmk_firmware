@@ -13,11 +13,11 @@ enum layers {
 
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     [0] = LAYOUT(
-        KC_ESC,   LT(NUM, KC_Q), LT(NUM, KC_W), LT(NUM, KC_F), LT(NUM, KC_P), LT(NUM, KC_B),                    KC_J,        KC_L,        KC_U,        KC_Y,        KC_MINS,     KC_DEL,
+        KC_ESC,   LT(NUM, KC_Q), LT(NUM, KC_W), LT(NUM, KC_F), LT(NUM, KC_P), KC_B,                             KC_J,        KC_L,        KC_U,        KC_Y,        KC_MINS,     KC_DEL,
         OSL(SYM), WIN_T(KC_A),   ALT_T(KC_R),   CTL_T(KC_S),   SFT_T(KC_T),   MEH_T(KC_G),                      MEH_T(KC_M), SFT_T(KC_N), CTL_T(KC_E), ALT_T(KC_I), WIN_T(KC_O), OSL(SYM),
-        XXXXXXX,  LT(NAV, KC_Z), LT(NAV, KC_X), LT(NAV, KC_C), LT(NAV, KC_D), LT(NAV, KC_V),                    KC_K,        KC_H,        KC_COMMA,    KC_DOT,      KC_BSPC,     XXXXXXX,
+        XXXXXXX,  LT(NAV, KC_Z), LT(NAV, KC_X), LT(NAV, KC_C), LT(NAV, KC_D), KC_V,                             KC_K,        KC_H,        KC_COMMA,    KC_DOT,      KC_BSPC,     XXXXXXX,
         XXXXXXX,  XXXXXXX,       XXXXXXX,       XXXXXXX,       XXXXXXX,       XXXXXXX,                          XXXXXXX,     XXXXXXX,     XXXXXXX,     XXXXXXX,     XXXXXXX,     XXXXXXX,
-                                                                              LT(1,KC_SPC), XXXXXXX,    KC_ENT, KC_SPC
+                                                                              OSL(NAV),      OSL(NUM),  KC_ENT, KC_SPC
     ),
     [1] = LAYOUT(
         _______, _______, _______, _______, _______, _______,                      KC_PGUP, KC_HOME, KC_UP,   KC_END,  _______, _______,
@@ -47,7 +47,7 @@ const uint16_t PROGMEM combo_F2[] = {LT(NUM, KC_Q), WIN_T(KC_A), COMBO_END};
 const uint16_t PROGMEM combo_F3[] = {LT(NUM, KC_W), ALT_T(KC_R), COMBO_END};
 const uint16_t PROGMEM combo_F4[] = {LT(NUM, KC_F), CTL_T(KC_S), COMBO_END};
 const uint16_t PROGMEM combo_F5[] = {LT(NUM, KC_P), SFT_T(KC_T), COMBO_END};
-const uint16_t PROGMEM combo_F6[] = {LT(NUM, KC_B), MEH_T(KC_G), COMBO_END};
+const uint16_t PROGMEM combo_F6[] = {KC_B, MEH_T(KC_G), COMBO_END};
 const uint16_t PROGMEM combo_F7[] = {KC_J, MEH_T(KC_M), COMBO_END};
 const uint16_t PROGMEM combo_F8[] = {KC_L, SFT_T(KC_N), COMBO_END};
 const uint16_t PROGMEM combo_F9[] = {KC_U, CTL_T(KC_E), COMBO_END};
