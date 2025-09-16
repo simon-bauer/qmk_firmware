@@ -12,3 +12,5 @@
 // releases between AUTO_SHIFT_TIMEOUT and TAPPING_TERM are not tested
 #define AUTO_SHIFT_TIMEOUT TAPPING_TERM
 #define AUTO_SHIFT_MODIFIERS
+
+#define TAP_CODE_DELAY 2

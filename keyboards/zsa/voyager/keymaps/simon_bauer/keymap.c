@@ -21,7 +21,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     ),
     [1] = LAYOUT(
         _______, _______, _______, _______, _______, _______,                      KC_PGUP, KC_HOME, KC_UP,   KC_END,  _______, _______,
-        _______, _______, _______, _______, _______, _______,                      KC_PGDN, KC_LEFT, KC_DOWN, KC_RGHT, _______, _______,
+        _______, OS_LGUI, OS_LALT, OS_LCTL, OS_LSFT, _______,                      KC_PGDN, KC_LEFT, KC_DOWN, KC_RGHT, _______, _______,
         _______, _______, _______, _______, _______, _______,                      _______, KC_WBAK, KC_TAB,  KC_WFWD, _______, _______,
         _______, _______, _______, _______, _______, _______,                      _______, _______, _______, _______, _______, _______,
                                                      _______, _______,    _______, _______
@@ -34,10 +34,16 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
                                                      _______, _______,    _______, _______
     ),
     [3] = LAYOUT(
-        RM_TOGG, QK_KB,   RM_NEXT, RGB_M_P, RM_VALD, RM_VALU,                      _______, _______, _______, _______, _______, QK_BOOT,
-        _______, _______, KC_VOLD, KC_VOLU, KC_MUTE, _______,                      KC_PGUP, KC_HOME, KC_UP,   KC_END,  _______, _______,
-        _______, KC_MPRV, KC_MNXT, KC_MSTP, KC_MPLY, _______,                      KC_PGDN, KC_LEFT, KC_DOWN, KC_RGHT, _______, _______,
-        _______, _______, _______, _______, _______, _______,                      _______, C(S(KC_TAB)), C(KC_TAB), _______, _______, _______,
-                                                     _______, _______,    _______, _______
+        _______, _______, _______,     _______,   S(KC_6), S(KC_7),                      _______, KC_GRV,     KC_LBRC,    KC_RBRC,    _______,    _______,
+        S(KC_4), S(KC_1), S(KC_EQL),   S(KC_8),   KC_EQL,  S(KC_BSLS),                   S(KC_3), S(KC_QUOT), S(KC_9),    S(KC_0),    S(KC_SLSH), _______,
+        _______, KC_SLSH, S(KC_COMMA), S(KC_DOT), S(KC_5), S(KC_GRV),                    S(KC_2), KC_QUOT,    S(KC_LBRC), S(KC_RBRC), KC_BSLS,    _______,
+        _______, _______, _______,     _______,   _______, _______,                      _______, _______,    _______,    _______,    _______,    _______,
+                                                           _______, _______,    _______, _______
     ),
+};
+
+const uint16_t PROGMEM combo_F1[] = {KC_ESC, OSL(SYM), COMBO_END};
+
+combo_t key_combos[] = {
+    COMBO(combo_F1, KC_F1),
 };
